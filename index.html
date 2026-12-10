@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aniket's personal portfolio — Computer Science and Software Engineering." />
+  <meta name="theme-color" content="#0b0b18" />
+  <title>Aniket | Code. Create. Innovate.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#home" aria-label="Aniket home">A<span>.</span></a>
+    <div class="sidebar-caption">PORTFOLIO</div>
+    <nav class="side-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home"><span class="nav-icon">⌂</span>Home</a>
+      <a class="nav-link" href="#about"><span class="nav-icon">◎</span>About</a>
+      <a class="nav-link" href="#education"><span class="nav-icon">▤</span>Education</a>
+      <a class="nav-link" href="#skills"><span class="nav-icon">⌘</span>Skills</a>
+      <a class="nav-link" href="#projects"><span class="nav-icon">▧</span>Projects</a>
+      <a class="nav-link" href="#contact"><span class="nav-icon">✉</span>Contact</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="status-dot"></div>
+      <span>Open to learning & building</span>
+      <div class="social-links">
+        <a href="https://github.com/anikett62" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+        <a href="mailto:aniketxcode@gmail.com" aria-label="Email">@</a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> HELLO, WORLD! I'M</div>
+        <h1>Aniket<span class="gradient-period">.</span></h1>
+        <p class="hero-role">Computer Science <span>&</span><br class="mobile-break"> Software Engineering</p>
+        <p class="hero-tagline">Code. Create. Innovate.</p>
+        <p class="hero-description">I love coding and building websites. I enjoy turning ideas into interactive digital experiences through technology.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-ghost" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta">
+          <span><i></i> BCA · 2nd Semester</span>
+          <span class="meta-divider">/</span>
+          <span>Creative Thinker</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Abstract purple and blue gradient artwork">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orb-core"></div>
+        <div class="orb-glow"></div>
+        <div class="floating-chip chip-code">&lt;/&gt; <small>CODE</small></div>
+        <div class="floating-chip chip-idea">✦ <small>IDEAS</small></div>
+        <div class="floating-chip chip-build">✧ <small>BUILD</small></div>
+        <div class="art-caption">IDEAS INTO INTERFACES</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section content-section" id="about">
+      <div class="section-heading reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> A LITTLE INTRODUCTION</div>
+        <h2>About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card reveal">
+          <div class="card-kicker">WHO I AM</div>
+          <h3>Curious mind.<br><span class="gradient-text">Creative builder.</span></h3>
+          <p>I'm Aniket, a BCA student interested in Computer Science and Software Engineering. I love coding and building websites, and I'm exploring how technology can turn thoughtful ideas into useful digital experiences.</p>
+          <p>My journey is built around learning, experimenting, and improving one project at a time.</p>
+        </div>
+        <div class="traits-column">
+          <div class="trait-card reveal"><span class="trait-symbol">✦</span><div><h3>Creative Thinker</h3><p>Enjoys exploring fresh ideas and approaches.</p></div></div>
+          <div class="trait-card reveal"><span class="trait-symbol">⌘</span><div><h3>Technology Enthusiast</h3><p>Curious about tools, systems, and what technology makes possible.</p></div></div>
+          <div class="trait-card reveal"><span class="trait-symbol">◇</span><div><h3>Software Development Enthusiast</h3><p>Interested in creating useful software and digital experiences.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section content-section" id="education">
+      <div class="section-heading reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> MY ACADEMIC PATH</div>
+        <h2>Education<span class="gradient-text">.</span></h2>
+      </div>
+      <article class="education-card glass-card reveal">
+        <div class="education-icon">▤</div>
+        <div class="education-info">
+          <div class="card-kicker">CURRENTLY STUDYING</div>
+          <h3>Bachelor of Computer Applications <span>(BCA)</span></h3>
+          <p>2nd Semester</p>
+        </div>
+        <div class="education-badge">Undergraduate</div>
+      </article>
+    </section>
+
+    <section class="section content-section" id="skills">
+      <div class="section-heading reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> WHAT I WORK WITH</div>
+        <h2>Technical <span class="gradient-text">Skills</span></h2>
+        <p class="section-subtitle">A snapshot of my current learning journey.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card glass-card reveal"><div class="skill-top"><span class="skill-icon orange">C</span><span class="skill-state complete">Completed</span></div><h3>C Programming</h3><p>Programming fundamentals and problem-solving basics.</p><div class="skill-track"><span style="width:100%"></span></div></article>
+        <article class="skill-card glass-card reveal"><div class="skill-top"><span class="skill-icon coral">5</span><span class="skill-state complete">Completed</span></div><h3>HTML</h3><p>Structuring content and building web page layouts.</p><div class="skill-track"><span style="width:100%"></span></div></article>
+        <article class="skill-card glass-card reveal"><div class="skill-top"><span class="skill-icon blue">3</span><span class="skill-state complete">Completed</span></div><h3>CSS</h3><p>Styling, layouts, responsive design, and visual polish.</p><div class="skill-track"><span style="width:100%"></span></div></article>
+        <article class="skill-card glass-card reveal"><div class="skill-top"><span class="skill-icon yellow">JS</span><span class="skill-state learning">Basic knowledge</span></div><h3>JavaScript</h3><p>Learning the fundamentals of interactive web experiences.</p><div class="skill-track"><span style="width:35%"></span></div></article>
+        <article class="skill-card glass-card reveal"><div class="skill-top"><span class="skill-icon violet">GH</span><span class="skill-state learning">Basic knowledge</span></div><h3>Git & GitHub</h3><p>Learning version control and sharing code repositories.</p><div class="skill-track"><span style="width:35%"></span></div></article>
+      </div>
+      <p class="skills-note">Skill indicators describe learning status, not a formal proficiency score.</p>
+    </section>
+
+    <section class="section content-section" id="projects">
+      <div class="section-heading reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THINGS I'LL BUILD</div>
+        <h2>Selected <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">This space will grow as I create and publish projects.</p>
+      </div>
+      <div class="project-placeholder glass-card reveal">
+        <div class="project-orbit"><span>✦</span></div>
+        <div class="project-copy"><div class="card-kicker">WORK IN PROGRESS</div><h3>Something is taking shape.</h3><p>I'm currently learning and exploring ideas for my first projects. Check back soon to see what I build.</p><span class="coming-soon"><i></i> PROJECTS COMING SOON</span></div>
+      </div>
+    </section>
+
+    <section class="section content-section contact-section" id="contact">
+      <div class="section-heading reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> LET'S CONNECT</div>
+        <h2>Have an idea?<br><span class="gradient-text">Let's talk.</span></h2>
+        <p class="section-subtitle">For conversations about technology, learning, and building things.</p>
+      </div>
+      <div class="contact-grid reveal">
+        <a class="contact-card glass-card" href="mailto:aniketxcode@gmail.com"><span class="contact-icon">✉</span><div><small>EMAIL</small><strong>aniketxcode@gmail.com</strong></div><span class="contact-arrow">↗</span></a>
+        <a class="contact-card glass-card" href="https://github.com/anikett62" target="_blank" rel="noopener noreferrer"><span class="contact-icon">GH</span><div><small>GITHUB</small><strong>github.com/anikett62</strong></div><span class="contact-arrow">↗</span></a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <a class="footer-brand" href="#home">ANIKET<span>.</span></a>
+      <p>© 2026 Aniket. All Rights Reserved.</p>
+      <a href="#home" class="back-top">BACK TO TOP ↑</a>
+    </footer>
+  </main>
+</body>
+</html>
